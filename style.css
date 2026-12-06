@@ -364,7 +364,7 @@ a {
 }
 
 /* Warm Yellow Card */
-.oasis-card {
+.odd-card {
   position: relative;
   border-radius: 28px;
   background-color: var(--card-bg);
